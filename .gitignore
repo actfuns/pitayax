@@ -1,0 +1,35 @@
+# Binaries
+drakmor
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+bin/
+
+# Test output and profiling
+*.test
+*.out
+coverage.txt
+cp.out
+
+# Dependencies
+vendor/
+
+# Go workspace files
+go.work
+go.work.sum
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# PID files
+.drakmor-*.pid
+
+# IDE and OS files
+.idea/
+.vscode/
+*.swp
+.DS_Store
